@@ -1,0 +1,6 @@
+ls = list files and folders
+pwd = print working directory
+mkdir = make new directory
+touch = create a new file
+rm = remove a file
+
